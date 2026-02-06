@@ -25,6 +25,7 @@ public class Main {
             }
         }
 
+        //COMPLEJIDAD O N CUADRADO POR LOS CICLOS REPETITIVOS
         imprimirArray(arrP);//imprimo el arreglo despues
     }
     public static void main(String[] args) {//funcion prinicpal main
